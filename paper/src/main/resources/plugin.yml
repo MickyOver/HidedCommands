@@ -1,0 +1,22 @@
+name: HideCommandsPaper
+main: com.hidecommands.paper.HideCommandsPaperPlugin
+version: 1.1.0
+api-version: '1.21'
+authors: [sanz_]
+softdepend: [LuckPerms]
+commands:
+  hc:
+    description: Manage HideCommands from a Paper backend
+    usage: /hc [gui|status|reload|chat|search|input]
+    permission: hidecommands.admin
+  hcgui:
+    description: Open HideCommands inventory GUI
+    usage: /hcgui [gui|status|reload|chat|search|input]
+    permission: hidecommands.admin
+  hcstatus:
+    description: Show HideCommands status from the proxy
+    usage: /hcstatus
+    permission: hidecommands.admin
+permissions:
+  hidecommands.admin:
+    default: op

@@ -1,0 +1,19 @@
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven / build output
+target/
+**/target/
+.m2/
+
+# Logs
+*.log
+
+# Packaged artifacts
+*.jar
+

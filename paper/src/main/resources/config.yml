@@ -1,0 +1,4 @@
+# HideCommands Paper settings (companion-only)
+companion:
+  # How long to wait without bridge responses before returning to waiting-companion-link state.
+  proxy-detection-timeout-seconds: 12
